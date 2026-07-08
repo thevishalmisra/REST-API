@@ -17,7 +17,7 @@ It connects to a local MongoDB database and currently supports:
 ## Project Structure
 
 ```text
-restfulapi/
+REST-API/
 |-- package.json
 |-- package-lock.json
 |-- README.md
